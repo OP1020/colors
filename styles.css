@@ -1,0 +1,26 @@
+h1{
+color:darkred;
+    background-color:lightpink;
+}
+
+h2{
+    color: #FF00FF;
+}
+
+h3{
+    color: rgb(0, 0, 255);
+    background-color: rgb(128, 128, 128);
+}
+
+h4{
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgba(255, 255, 255, 1);
+}
+
+h5{
+    background-color: hsl(200, 50%, 70%);
+}
+
+h6{
+    background-color: hsla(60, 100%, 50%, 0.5);
+}
